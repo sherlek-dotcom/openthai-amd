@@ -1,0 +1,24 @@
+# Local models & caches
+models/
+*.bin
+*.safetensors
+*.pt
+
+# Benchmark / personal media files
+bench_dec3/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.ogg
+*.srt
+*.log
+
+# Python environments
+.venv/
+.venv_rocm/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

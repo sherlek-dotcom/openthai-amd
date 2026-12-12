@@ -1,0 +1,14 @@
+# Install PyTorch for AMD ROCm on Windows (Python 3.12) first:
+# https://repo.radeon.com/rocm/windows/rocm-rel-7.2.1/
+#   rocm_sdk_core-7.2.1-py3-none-win_amd64.whl
+#   rocm_sdk_devel-7.2.1-py3-none-win_amd64.whl
+#   rocm_sdk_libraries_custom-7.2.1-py3-none-win_amd64.whl
+#   rocm-7.2.1.tar.gz
+#   torch-2.9.1+rocm7.2.1-cp312-cp312-win_amd64.whl
+#   torchaudio-2.9.1+rocm7.2.1-cp312-cp312-win_amd64.whl
+
+transformers>=4.46.0
+soundfile
+librosa
+huggingface_hub
+numpy
